@@ -1,0 +1,323 @@
+{
+  "Metadata": {
+    "title": "Jezzini Risk Advisory | Insurance and Risk Advisory Lebanon",
+    "description": "Jezzini Risk Advisory is a Lebanon-based insurance and risk advisory practice helping businesses, families, and institutions review existing coverage, improve protection, and build long-term trusted relationships.",
+    "ogDescription": "Professional insurance and risk advisory in Lebanon for businesses, professionals, and families seeking serious long-term guidance."
+  },
+  "Common": {
+    "brand": "Jezzini Risk Advisory",
+    "tagline": "Insurance and Risk Advisory",
+    "language": "Language"
+  },
+  "Navbar": {
+    "about": "About",
+    "process": "Process",
+    "audiences": "Who We Help",
+    "services": "Advisory Areas",
+    "corporate": "Corporate",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "contactCta": "Contact Us",
+    "reviewCta": "Request a Review"
+  },
+  "Hero": {
+    "eyebrow": "Lebanon-Based Insurance and Risk Advisory",
+    "title": "Protecting Businesses, Families & Financial Futures",
+    "subtitle": "Professional insurance and risk advisory solutions tailored for individuals and businesses, with a strong focus on reviewing current structures, improving protection, and supporting long-term relationships.",
+    "supporting": "This is not about pushing random policies. It is about helping clients make better protection decisions with clarity, discipline, and responsive follow-through.",
+    "primaryCta": "Request a Free Policy Review",
+    "secondaryCta": "Speak on WhatsApp",
+    "supportLine": "For businesses, families, professional referrals, and consultation requests.",
+    "highlights": {
+      "banking": "20+ years in banking and client-facing financial work",
+      "review": "Coverage review, comparison, and optimization",
+      "claims": "Claims guidance and long-term relationship support"
+    },
+    "card": {
+      "eyebrow": "Practice Profile",
+      "title": "Founder-led advisory with banking discipline and insurance consulting focus",
+      "backgroundTitle": "Background",
+      "backgroundText": "Built on experience across banking, branch operations, client relations, VIP and business accounts, compliance exposure, and present-day insurance advisory work.",
+      "positioningTitle": "Positioning",
+      "positioningText": "A calm, consultative practice for clients who want serious guidance around employee coverage, protection review, claims support, and stronger long-term decisions."
+    }
+  },
+  "About": {
+    "eyebrow": "About Jezzini Risk Advisory",
+    "title": "A premium advisory identity built on financial experience, client trust, and practical insurance guidance.",
+    "description": "Jezzini Risk Advisory is positioned as a serious consulting relationship, not a sales page. The practice is shaped by more than 20 years of banking and client-facing financial experience, now applied to insurance review, business protection, employee coverage, and long-term advisory support.",
+    "credentials": {
+      "banking": {
+        "title": "Banking and branch operations",
+        "description": "Built on more than two decades of banking exposure, branch operations, and day-to-day client relationship management."
+      },
+      "compliance": {
+        "title": "Compliance and financial discipline",
+        "description": "A practical understanding of compliance, financial operations, and the importance of well-structured decisions."
+      },
+      "vip": {
+        "title": "VIP and business client experience",
+        "description": "Experience serving professionals, families, and business relationships where trust, discretion, and responsiveness matter."
+      },
+      "insurance": {
+        "title": "Current insurance consulting focus",
+        "description": "Insurance advisory support centered on review, comparison, optimization, claims guidance, and continuity over time."
+      }
+    },
+    "stats": {
+      "experience": {
+        "value": "20+",
+        "label": "Years in Banking and Client-Facing Financial Work"
+      },
+      "clients": {
+        "value": "VIP + Business",
+        "label": "Relationship Experience Across Individual and Corporate Clients"
+      },
+      "advisory": {
+        "value": "Long-Term",
+        "label": "Advisory Mindset Focused on Protection and Continuity"
+      }
+    },
+    "perspectiveEyebrow": "Advisory Perspective",
+    "perspectiveText": "Most clients do not need noise. They need a trusted professional to review what already exists, explain what matters, and remain available when decisions and claims become time-sensitive."
+  },
+  "Process": {
+    "eyebrow": "Consultation Process",
+    "title": "A consultative process designed to review, clarify, improve, and support over time.",
+    "description": "Many clients already have insurance. What they need is a more thoughtful review, stronger structure, and a reliable relationship when follow-up matters.",
+    "steps": {
+      "review": {
+        "title": "Review the current structure",
+        "description": "Assess existing insurance arrangements, coverage scope, renewal patterns, and areas that may no longer fit current needs."
+      },
+      "gaps": {
+        "title": "Identify gaps and inefficiencies",
+        "description": "Highlight overlaps, weak protection points, employee coverage issues, and opportunities to improve clarity and value."
+      },
+      "recommend": {
+        "title": "Recommend better-fit solutions",
+        "description": "Guide clients toward stronger protection decisions aligned with business realities, family priorities, and long-term planning."
+      },
+      "support": {
+        "title": "Stay involved after placement",
+        "description": "Remain available for follow-up, claims support, renewals, and relationship continuity instead of disappearing after a transaction."
+      }
+    }
+  },
+  "Audiences": {
+    "eyebrow": "Who We Serve",
+    "title": "Focused on the kinds of clients who value trust, responsiveness, and a long-term advisory relationship.",
+    "description": "The firm is not trying to look like a mass-market sales operation. It is built for business owners, institutions, professionals, and families who want serious guidance.",
+    "items": {
+      "smes": {
+        "title": "SMEs and business owners",
+        "description": "For leaders who want a more structured view of risk, employee coverage, and business protection decisions."
+      },
+      "schools": {
+        "title": "Schools and institutions",
+        "description": "Support for organizations that need dependable employee benefits guidance and steady advisory responsiveness."
+      },
+      "clinics": {
+        "title": "Clinics and medical practices",
+        "description": "Coverage review and planning shaped around staff wellbeing, operational continuity, and practical healthcare realities."
+      },
+      "restaurants": {
+        "title": "Restaurants and operating businesses",
+        "description": "Advisory support for businesses that need better continuity planning, team protection, and day-to-day practicality."
+      },
+      "professionals": {
+        "title": "Professionals and families",
+        "description": "Personal protection guidance for clients who want clarity, comparison, and a trusted long-term relationship."
+      }
+    }
+  },
+  "Services": {
+    "eyebrow": "Advisory Areas",
+    "title": "What clients typically need is not more noise, but better structure, clearer comparison, and steady support.",
+    "description": "These advisory areas reflect how Jezzini Risk Advisory helps clients review, improve, and manage protection decisions across both business and personal contexts.",
+    "items": {
+      "review": {
+        "title": "Coverage review and comparison",
+        "description": "Structured review of current policies to help clients understand whether protection is still aligned with present needs."
+      },
+      "employee": {
+        "title": "Employee benefits optimization",
+        "description": "Guidance for businesses seeking stronger employee coverage, clearer benefit structures, and better relationship outcomes."
+      },
+      "medical": {
+        "title": "Medical and family protection review",
+        "description": "Support for individuals and families who want more confidence in medical protection and broader financial resilience."
+      },
+      "corporate": {
+        "title": "Corporate insurance structuring",
+        "description": "Advisory support around business continuity, operational exposure, and coverage priorities for growing organizations."
+      },
+      "claims": {
+        "title": "Claims guidance and follow-through",
+        "description": "Hands-on support when clients need help navigating claims, understanding next steps, and staying informed."
+      },
+      "planning": {
+        "title": "Long-term protection planning",
+        "description": "A relationship-oriented approach that helps clients improve decisions over time rather than chasing one-off transactions."
+      }
+    }
+  },
+  "WhyChooseUs": {
+    "eyebrow": "Why Choose Us",
+    "title": "The difference is not louder marketing. It is better judgment, steadier communication, and a more serious advisory posture.",
+    "description": "Trust grows when clients feel heard, informed, and supported beyond the initial decision. That is the tone the business should carry throughout the relationship.",
+    "items": {
+      "advisory": {
+        "title": "Advisory before product",
+        "description": "The focus is not on pushing random policies. It is on understanding what already exists, then improving it where needed."
+      },
+      "communication": {
+        "title": "Calm and executive communication",
+        "description": "Clients should feel they are speaking with a serious advisor who understands financial relationships, not a high-pressure salesperson."
+      },
+      "responsiveness": {
+        "title": "High responsiveness and continuity",
+        "description": "Modern, digitally present communication matters, especially for WhatsApp follow-up, business needs, and claims situations."
+      },
+      "relationships": {
+        "title": "Relationship value over time",
+        "description": "The strongest outcome is not a single placement. It is a long-term professional relationship clients are comfortable returning to."
+      }
+    }
+  },
+  "Corporate": {
+    "eyebrow": "Corporate Solutions",
+    "title": "For businesses, the conversation often starts with what already exists and whether it is still serving the team well.",
+    "description": "Jezzini Risk Advisory supports SMEs, clinics, restaurants, schools, companies, and institutions with a more disciplined view of employee coverage, business protection, renewal decisions, and relationship continuity.",
+    "segments": {
+      "smes": "SMEs",
+      "schools": "Schools",
+      "clinics": "Clinics",
+      "restaurants": "Restaurants",
+      "companies": "Companies",
+      "institutions": "Institutions"
+    },
+    "items": {
+      "employee": {
+        "title": "Review employee coverage with a business lens",
+        "description": "Assess whether current employee benefits still fit team expectations, retention goals, and the operating realities of the business."
+      },
+      "structure": {
+        "title": "Improve protection without adding noise",
+        "description": "Not every business needs more policies. Many need clearer structures, better choices, and stronger support around what already exists."
+      },
+      "continuity": {
+        "title": "Support leadership with continuity and claims guidance",
+        "description": "Offer steady advisory follow-up for renewals, decisions, and claims-related questions as business needs evolve."
+      }
+    }
+  },
+  "Outcomes": {
+    "eyebrow": "Relationship Outcomes",
+    "title": "What clients usually value most is clarity, continuity, and having a trusted advisor available when needed.",
+    "description": "These are representative advisory outcomes the business is designed to support. They are intentionally framed as real client needs rather than polished marketing testimonials.",
+    "items": {
+      "clarity": {
+        "context": "Common for SMEs, families, and professionals",
+        "title": "Better clarity for existing coverage",
+        "description": "Many clients already have insurance. What they need is a more confident understanding of whether their current structure still makes sense."
+      },
+      "employee": {
+        "context": "Common for clinics, schools, and operating businesses",
+        "title": "Stronger employee protection decisions",
+        "description": "Business owners often need help balancing employee wellbeing, budget realities, and long-term relationship considerations."
+      },
+      "claims": {
+        "context": "Especially important during claims situations",
+        "title": "Reliable support when something goes wrong",
+        "description": "Responsive follow-through and practical guidance during claims can matter as much as the original coverage decision itself."
+      }
+    }
+  },
+  "PolicyReview": {
+    "eyebrow": "Free Policy Review",
+    "title": "A second look at existing coverage can often uncover better structure, clearer value, and fewer surprises later.",
+    "description": "For many businesses and families, the first useful step is not buying something new. It is reviewing what already exists with a more experienced advisory eye.",
+    "primaryCta": "Request a Free Policy Review",
+    "secondaryCta": "Start on WhatsApp",
+    "benefits": {
+      "clarity": "Understand whether current protection still fits today’s needs",
+      "comparison": "Identify gaps, overlap, or employee coverage inefficiencies",
+      "support": "Get practical guidance before renewals, changes, or claims"
+    }
+  },
+  "Faq": {
+    "eyebrow": "FAQ",
+    "title": "Clear answers for clients who want advisory support, not sales pressure.",
+    "description": "These are some of the questions serious clients usually ask before starting the conversation.",
+    "items": {
+      "existing": {
+        "question": "Can you help if we already have insurance?",
+        "answer": "Yes. In many cases, the work begins with reviewing current coverage, identifying weaknesses or inefficiencies, and helping you decide what should be improved."
+      },
+      "businesses": {
+        "question": "Do you work with business owners and employee coverage plans?",
+        "answer": "Yes. Jezzini Risk Advisory supports SMEs, schools, clinics, restaurants, companies, and institutions that want stronger employee benefits and clearer protection decisions."
+      },
+      "claims": {
+        "question": "Do you provide support during claims?",
+        "answer": "Yes. Claims guidance and follow-through are part of the advisory relationship, especially when clients need clarity, responsiveness, and support under pressure."
+      },
+      "response": {
+        "question": "What is the fastest way to start a conversation?",
+        "answer": "WhatsApp is often the fastest path for an initial introduction, while more detailed consultations can continue by phone, email, or scheduled discussion."
+      },
+      "referrals": {
+        "question": "Are referrals and professional introductions welcome?",
+        "answer": "Yes. The business is intentionally relationship-focused, so referrals, business introductions, and long-term professional relationships are an important part of its growth."
+      }
+    }
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "Start a calm, confidential conversation about coverage review, claims support, or long-term protection planning.",
+    "description": "The goal is to make it easy for business owners, families, professionals, and referrers to start a serious advisory conversation without pressure.",
+    "methods": {
+      "email": {
+        "label": "Email",
+        "value": "contact@jezziniriskadvisory.com"
+      },
+      "location": {
+        "label": "Location",
+        "value": "Beirut, Lebanon"
+      },
+      "response": {
+        "label": "Response Style",
+        "value": "Fast digital follow-up for WhatsApp conversations, consultation requests, referral introductions, and claims-related guidance."
+      }
+    },
+    "whatsapp": "Speak on WhatsApp",
+    "linkedin": "LinkedIn",
+    "fitEyebrow": "Good fit inquiries",
+    "fitText": "Existing insurance review, employee coverage optimization, claims guidance, family protection discussions, and professional referrals.",
+    "formEyebrow": "Consultation Request",
+    "formIntro": "Share a brief outline of your situation. A concise message is enough to begin.",
+    "fields": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message"
+    },
+    "placeholders": {
+      "name": "Your name",
+      "email": "name@company.com",
+      "phone": "+961 ...",
+      "message": "Tell us whether this is about current coverage review, business protection, employee benefits, claims support, or another advisory need."
+    },
+    "submit": "Request Consultation",
+    "submitting": "Sending..."
+  },
+  "Footer": {
+    "description": "A relationship-led insurance and risk advisory practice for businesses, families, professionals, and institutions across Lebanon.",
+    "quickLinks": "Quick Links",
+    "advisoryAreas": "Advisory Areas",
+    "connect": "Connect",
+    "backToTop": "Back to top",
+    "copyright": "Copyright {year} Jezzini Risk Advisory. All rights reserved."
+  }
+}
