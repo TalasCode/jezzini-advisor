@@ -35,31 +35,35 @@ export function Navbar() {
     };
   }, [isOpen]);
 
-  const brandLockup = (
-    <Link href="/" className="flex min-w-0 items-center gap-3">
-      <div className={`flex items-center gap-3 ${isRTL ? "flex-row-reverse" : ""}`}>
-        <div className={`flex items-center gap-3 shrink-0 ${isRTL ? "flex-row-reverse" : ""}`}>
-          <span
-            className={`font-display text-[2rem] leading-none tracking-[-0.04em] ${
-              isLightSurface ? "text-midnight" : "text-white"
-            }`}
+  function renderBrandLockup() {
+    return (
+      <Link href="/" className="flex min-w-0 items-center gap-3">
+        <div className={`flex items-center gap-3 ${isRTL ? "flex-row-reverse" : ""}`}>
+          <div
+            className={`flex items-center gap-3 shrink-0 ${isRTL ? "flex-row-reverse" : ""}`}
           >
-            JRA
-          </span>
-          <span className="h-px w-5 rounded-full bg-gold/85" />
+            <span
+              className={`font-display text-[2rem] leading-none tracking-[-0.04em] ${
+                isLightSurface ? "text-midnight" : "text-white"
+              }`}
+            >
+              JRA
+            </span>
+            <span className="h-px w-5 rounded-full bg-gold/85" />
+          </div>
+          <div className={`hidden min-w-0 xl:block ${isRTL ? "text-right" : ""}`}>
+            <p
+              className={`truncate text-[0.78rem] font-semibold leading-none ${
+                isLightSurface ? "text-midnight/92" : "text-white/95"
+              } ${isRTL ? "tracking-normal" : "uppercase tracking-[0.18em]"}`}
+            >
+              {common("brand")}
+            </p>
+          </div>
         </div>
-        <div className={`hidden min-w-0 xl:block ${isRTL ? "text-right" : ""}`}>
-          <p
-            className={`truncate text-[0.78rem] font-semibold leading-none ${
-              isLightSurface ? "text-midnight/92" : "text-white/95"
-            } ${isRTL ? "tracking-normal" : "uppercase tracking-[0.18em]"}`}
-          >
-            {common("brand")}
-          </p>
-        </div>
-      </div>
-    </Link>
-  );
+      </Link>
+    );
+  }
 
   return (
     <header className="fixed inset-x-0 top-0 z-50">
@@ -77,7 +81,7 @@ export function Navbar() {
           <div
             className={`flex items-center justify-between gap-4 lg:hidden ${isRTL ? "flex-row-reverse" : ""}`}
           >
-            {brandLockup}
+            {renderBrandLockup()}
             <button
               type="button"
               aria-label="Toggle navigation"
@@ -97,7 +101,7 @@ export function Navbar() {
               isRTL ? "lg:[direction:rtl]" : ""
             }`}
           >
-            <div className="min-w-0">{brandLockup}</div>
+            <div className="min-w-0">{renderBrandLockup()}</div>
 
             <div className="hidden min-w-0 items-center justify-center gap-6 xl:flex 2xl:gap-8">
               {navItems.map((item) => (
@@ -153,4 +157,39 @@ export function Navbar() {
             <div className={`flex ${isRTL ? "justify-end" : "justify-start"}`}>
               <LanguageSwitcher theme="dark" />
             </div>
-            <div className="mt-4 flex flex-col gap-
+            <div className="mt-4 flex flex-col gap-4">
+              {navItems.map((item) => (
+                <a
+                  key={item.href}
+                  href={item.href}
+                  className={`rounded-2xl border border-white/8 px-4 py-3 text-sm text-white/80 transition hover:bg-white/5 hover:text-white ${
+                    isRTL ? "text-right" : ""
+                  }`}
+                  onClick={() => setIsOpen(false)}
+                >
+                  {t(item.key)}
+                </a>
+              ))}
+            </div>
+            <div className="mt-6 grid gap-3">
+              <a
+                href="#contact"
+                className="button-secondary-dark justify-center px-5 py-3 text-sm"
+                onClick={() => setIsOpen(false)}
+              >
+                {t("contactCta")}
+              </a>
+              <a
+                href="#review"
+                className="button-primary justify-center px-5 py-3 text-sm"
+                onClick={() => setIsOpen(false)}
+              >
+                {t("reviewCta")}
+              </a>
+            </div>
+          </div>
+        </div>
+      ) : null}
+    </header>
+  );
+}

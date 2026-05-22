@@ -140,8 +140,8 @@ export const contactMethods: Array<{
 
 export const contactDetails = {
   email: "contact@jezziniriskadvisory.com",
-  whatsappUrl: "https://wa.me/96100000000",
-  linkedInUrl: "https://www.linkedin.com/company/jezzini-risk-advisory",
+  whatsappUrl: "https://wa.me/9613020975",
+  linkedInUrl: "https://www.linkedin.com/company/122803918/",
   location: {
     en: "Beirut, Lebanon",
     ar: "بيروت، لبنان",
